@@ -8,13 +8,7 @@ import { getFirestore } from "firebase/firestore";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAZP4zBdDRN-gyQvnq2knhK0ibKL5ESKXY",
-  authDomain: "ayudantiacafeteria.firebaseapp.com",
-  projectId: "ayudantiacafeteria",
-  storageBucket: "ayudantiacafeteria.firebasestorage.app",
-  messagingSenderId: "150896995021",
-  appId: "1:150896995021:web:65a9196a15942af9595784",
-  measurementId: "G-L47D2HK906"
+  //Tus credenciales
 };
 
 // Initialize Firebase
